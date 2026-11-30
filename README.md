@@ -363,10 +363,11 @@ void assert_failed(uint8_t *file, uint32_t line)
 ```
 FOR PULSE AT 500
 
-TON = 
-TOFF=
-TOTAL TIME = 
-FREQUENCY = 1/(TOTAL TIME)
+TON = 5 × 0.1 = 0.5
+TOFF = 5 × 0.1 = 0.5
+TOTAL TIME = TON + TOFF = 0.5 + 0.5 = 1
+FREQUENCY = 1 / (TOTAL TIME) = 1 / 1 = 1 Hz
+DUTY RATIO = TON / (TON + TOFF) = 0.5 / 1 = 0.5
 ```
 <img width="1379" height="884" alt="Screenshot 2026-11-30 190954" src="https://github.com/user-attachments/assets/709e2020-ce80-4185-90bb-202627f745d1" />
 
@@ -375,11 +376,11 @@ FREQUENCY = 1/(TOTAL TIME)
 ```
 FOR PULSE AT 700
 
-TON = 
-TOFF=
-
-TOTAL TIME = 
-FREQUENCY = 1/(TOTAL TIME)
+TON = 7 × 0.1 = 0.7
+TOFF = 3 × 0.1 = 0.3
+TOTAL TIME = TON + TOFF = 0.7 + 0.3 = 1
+FREQUENCY = 1 / (TOTAL TIME) = 1 / 1 = 1 Hz
+DUTY RATIO = TON / (TON + TOFF) = 0.7 / 1 = 0.7
 ```
 <img width="1379" height="883" alt="Screenshot 2026-11-30 191030" src="https://github.com/user-attachments/assets/3fdd9385-e1c8-48b8-aa81-4df036667173" />
 
