@@ -358,22 +358,22 @@ void assert_failed(uint8_t *file, uint32_t line)
  <img width="796" height="756" alt="Screenshot 2026-11-30 195500" src="https://github.com/user-attachments/assets/efcb628b-85d1-451b-ad26-8ad84243f030" />
 
 
-## DUTY CYCLE AND FREQUENCY CALCULATION 
 
 
 
-FOR PULSE AT 500
+
+### FOR PULSE AT 500
 
 <img width="1379" height="884" alt="Screenshot 2026-11-30 190954" src="https://github.com/user-attachments/assets/709e2020-ce80-4185-90bb-202627f745d1" />
 
 
 
-FOR PULSE AT 700
+### FOR PULSE AT 700
 
 <img width="1379" height="883" alt="Screenshot 2026-11-30 191030" src="https://github.com/user-attachments/assets/3fdd9385-e1c8-48b8-aa81-4df036667173" />
 
 
-FOR PULSE AT 450
+### FOR PULSE AT 450
 
 <img width="1380" height="882" alt="Screenshot 2026-11-30 191102" src="https://github.com/user-attachments/assets/e68e0851-81da-43fc-9630-193c3626e6a1" />
 
